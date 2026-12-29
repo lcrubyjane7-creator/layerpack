@@ -1,6 +1,8 @@
 # Layerpack
 A small, dependency-free PNG/JPEG/WebP to layered PSD tool. It is useful when you already have separate transparent images from a rendering tool, an asset pipeline, or your own code and need to hand them to a designer as one editable document.
 
+**[Open Layerpack in your browser](https://lcrubyjane7-creator.github.io/layerpack/)**
+
 **No server, no uploads, no AI layer extraction.** Open `index.html` in a modern browser (the demo artwork is embedded and works offline), add several images, tune the layer order, names, visibility, and opacity, then download the PSD.
 
 ![Actual 11-layer demo contents](demo-layers.png)
